@@ -46,7 +46,7 @@ defaults:
     values:
       layout: default
 
-logo: /assets/images/laura-weiwu-crop.jpeg
+logo: /assets/images/laura-weiwu-haas-2026.jpeg
 include:
   - assets
 exclude:
