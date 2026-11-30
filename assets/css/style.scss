@@ -107,6 +107,13 @@ header {
   width: 230px;  // Adjust width of left sidebar
 }
 
+@media screen and (min-width: 961px) {
+  header > h1,
+  header > #site-description {
+    margin-left: 24px;
+  }
+}
+
 section {
   width: 620px;  // Adjust width of main content area
   border: none;
