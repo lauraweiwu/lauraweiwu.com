@@ -19,7 +19,8 @@ _Name pronunciation tip_ — my last name is two Chinese characters (危吴) and
 [Russell Sage Foundation Pipeline Grant](https://www.russellsage.org/apply/grants/pipeline), [Upjohn Institute Early Career Research Award](https://www.upjohn.org/early-career-research-awards)
 
 ### Changing Intergenerational Mobility and Family Structure: Evidence from New Linkages for the Mid-20th Century
-with Martha Stinson
+with Martha Stinson <br>
+<small><em><a href="mailto:lauraww@berkeley.edu">Email for draft</a>. Public disclosure pending Census review.</em></small>
 
 ### [Measuring Winners and Losers from Increasing Housing Supply]({{ '/assets/files/municipal_zoning_11_25.pdf' | relative_url }})
 with [Vincent Rollet](https://sites.google.com/site/vjrollet/home){:.co-author-link}
