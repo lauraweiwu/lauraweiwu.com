@@ -71,7 +71,7 @@ h3 a:visited,
 h3 a:hover,
 h3 a:focus {
   color: inherit;
-  border-bottom-color: rgba(84, 96, 150, 0.3);
+  border-bottom-color: currentColor;
 }
 
 h4 {
@@ -97,7 +97,7 @@ a {
   
   &:hover {
     color: #303030; // Darker shade for hover state
-    border-bottom: 0.5px solid rgba(48, 48, 48, 0.3);
+    border-bottom: 1px solid currentColor;
     font-weight: inherit !important;
   }
 }
@@ -167,7 +167,7 @@ section {
 .site-tabs a:hover,
 .site-tabs a:focus {
   color: #313131;
-  border-bottom: 1px solid rgba(49, 49, 49, 0.3);
+  border-bottom: 1px solid currentColor;
   font-weight: 400 !important;
   outline: none;
 }
@@ -179,7 +179,7 @@ section {
 .site-tabs a.active:active {
   color: #313131 !important;
   font-weight: 700 !important;
-  border-bottom: 1px solid rgba(49, 49, 49, 0.3) !important;
+  border-bottom: 1px solid currentColor !important;
 }
 
 .site-nav + h2 {
@@ -342,7 +342,7 @@ h3 + p + .accordion-wrapper {
   
   &:hover {
     color: #303030;
-    border-bottom: 0.5px solid rgba(48, 48, 48, 0.3);
+    border-bottom: 1px solid currentColor;
     background-color: transparent;
   }
 
@@ -368,7 +368,7 @@ h3 + p + .accordion-wrapper {
   
   &:hover {
     color: #303030; // Darker shade for hover state
-    border-bottom: 0.5px solid rgba(48, 48, 48, 0.3);
+    border-bottom: 1px solid currentColor;
   }
 }
 
