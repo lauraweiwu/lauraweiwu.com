@@ -8,20 +8,20 @@ I am a labor and urban economist at UC Berkeley. My research examines how geogra
 _Name pronunciation tip_ — my last name is two Chinese characters (危吴) and spoken as way-woo
 
 ## Working Papers {#working-papers}
-### Unequal Access: Racial Segregation and the Distributional Impacts of Interstate Highways in Cities
+### [Unequal Access: Racial Segregation and the Distributional Impacts of Interstate Highways in Cities]({{ '/assets/files/Unequal_Access_Manuscript.pdf' | relative_url }})
 #### _Revision requested at American Economic Review_ <br>
 {% include accordion_interstate_inequality.html %}
 [Best Student Paper](https://urbaneconomics.org/meetings/awards.html#:~:text=17th%20North%20American%20Meeting%20of,of%20Interstate%20Highways%20in%20Cities%22.), Urban Economics Association. <br>
 [Allan Nevins Dissertation Prize](https://eh.net/nevins-prize/), Economic History Association
 
-### Opportunity in Motion: Infrastructure, Job Access, and Intergenerational Mobility
+### [Opportunity in Motion: Infrastructure, Job Access, and Intergenerational Mobility]({{ '/assets/files/IGM_and_Highways_March_2026.pdf' | relative_url }})
 {% include accordion_interstate_igm.html %}
 [Russell Sage Foundation Pipeline Grant](https://www.russellsage.org/apply/grants/pipeline), [Upjohn Institute Early Career Research Award](https://www.upjohn.org/early-career-research-awards)
 
 ### Changing Intergenerational Mobility and Family Structure: Evidence from New Linkages for the Mid-20th Century
 with Martha Stinson
 
-### Measuring Winners and Losers from Increasing Housing Supply
+### [Measuring Winners and Losers from Increasing Housing Supply]({{ '/assets/files/municipal_zoning_11_25.pdf' | relative_url }})
 with [Vincent Rollet](https://sites.google.com/site/vjrollet/home){:.co-author-link}
 {% include accordion_zoning.html %}
 
