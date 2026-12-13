@@ -97,7 +97,7 @@ a {
   
   &:hover {
     color: #303030; // Darker shade for hover state
-    border-bottom: 1px solid #303030;
+    border-bottom: 0.5px solid rgba(48, 48, 48, 0.3);
     font-weight: inherit !important;
   }
 }
@@ -160,14 +160,14 @@ section {
   color: #727272;
   font-size: 15px;
   font-weight: 400;
-  border-bottom: 2px solid transparent;
+  border-bottom: 1px solid transparent;
   transition: color 0.2s ease;
 }
 
 .site-tabs a:hover,
 .site-tabs a:focus {
   color: #313131;
-  border-bottom: 2px solid #313131;
+  border-bottom: 1px solid rgba(49, 49, 49, 0.3);
   font-weight: 400 !important;
   outline: none;
 }
@@ -178,8 +178,8 @@ section {
 .site-tabs a.active:visited,
 .site-tabs a.active:active {
   color: #313131 !important;
-  font-weight: 700;
-  border-bottom: 2px solid #313131 !important;
+  font-weight: 700 !important;
+  border-bottom: 1px solid rgba(49, 49, 49, 0.3) !important;
 }
 
 .site-nav + h2 {
@@ -342,7 +342,7 @@ h3 + p + .accordion-wrapper {
   
   &:hover {
     color: #303030;
-    border-bottom: 1px solid #303030;
+    border-bottom: 0.5px solid rgba(48, 48, 48, 0.3);
     background-color: transparent;
   }
 
@@ -368,7 +368,7 @@ h3 + p + .accordion-wrapper {
   
   &:hover {
     color: #303030; // Darker shade for hover state
-    border-bottom: 1px solid #303030;
+    border-bottom: 0.5px solid rgba(48, 48, 48, 0.3);
   }
 }
 
