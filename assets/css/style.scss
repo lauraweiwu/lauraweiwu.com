@@ -93,7 +93,7 @@ a[href^="mailto:"] {
 a {
   color: #313131;  // Change this to your preferred color
   text-decoration: none;
-  transition: all 0.3s ease;
+  transition: color 0.3s ease, background-color 0.3s ease;
   
   &:hover {
     color: #303030; // Darker shade for hover state
@@ -223,7 +223,7 @@ html {
   padding: 2px 6px;
   border: none;
   outline: none;
-  transition: 0.3s;
+  transition: color 0.3s ease, background-color 0.3s ease;
   font-size: 13px;
   font-weight: normal;
   line-height: 1.2;
@@ -337,7 +337,7 @@ h3 + p + .accordion-wrapper {
   text-decoration: none;
   border-radius: 0;
   border: none;
-  transition: all 0.3s ease;
+  transition: color 0.3s ease, background-color 0.3s ease;
   margin-right: 15px;  // Add some spacing between links
   
   &:hover {
@@ -364,7 +364,7 @@ h3 + p + .accordion-wrapper {
 .co-author-link {
   color: #313131; 
   text-decoration: none;
-  transition: all 0.3s ease;
+  transition: color 0.3s ease, background-color 0.3s ease;
   
   &:hover {
     color: #303030; // Darker shade for hover state
