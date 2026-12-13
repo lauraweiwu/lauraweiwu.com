@@ -28,7 +28,7 @@ with [Vincent Rollet](https://sites.google.com/site/vjrollet/home){:.co-author-l
 
 ## Publications
 ### [Essays on Inequality in Cities: Evidence from the Interstate Highway System](https://www.cambridge.org/core/journals/journal-of-economic-history/article/summaries-of-doctoral-dissertations/703E5191B9E014DFD635E1FC93F7DDF4?utm_campaign=shareaholic&utm_medium=copy_link&utm_source=bookmark)
-[Dissertation summary](https://www.cambridge.org/core/journals/journal-of-economic-history/article/summaries-of-doctoral-dissertations/703E5191B9E014DFD635E1FC93F7DDF4?utm_campaign=shareaholic&utm_medium=copy_link&utm_source=bookmark) for the Allan Nevins Prize for best dissertation in American Economic History. <br>
+Dissertation summary for the Allan Nevins Prize for best dissertation in American Economic History. <br>
 <span class="journal">Journal of Economic History</span>, 2025, 85(2), 549-554
 
 ## Works in Progress
