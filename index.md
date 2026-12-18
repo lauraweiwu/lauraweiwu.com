@@ -9,7 +9,7 @@ _Name pronunciation tip_ — my last name is two Chinese characters (危吴) and
 
 ## Working Papers {#working-papers}
 ### [Unequal Access: Racial Segregation and the Distributional Impacts of Interstate Highways in Cities]({{ '/assets/files/Unequal_Access_Manuscript.pdf' | relative_url }})
-#### _Revision requested at <span class="journal-emphasis">American Economic Review</span>_ <br>
+#### Revision requested, <em class="journal-emphasis">American Economic Review</em> <br>
 {% include accordion_interstate_inequality.html %}
 [Best Student Paper](https://urbaneconomics.org/meetings/awards.html#:~:text=17th%20North%20American%20Meeting%20of,of%20Interstate%20Highways%20in%20Cities%22.), Urban Economics Association. <br>
 [Allan Nevins Dissertation Prize](https://eh.net/nevins-prize/), Economic History Association

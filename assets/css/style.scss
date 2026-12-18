@@ -196,8 +196,19 @@ html {
 
 
 // Publication components
+@font-face {
+  font-family: "Lato Journal";
+  src: url("../fonts/lato/LatoLatin-MediumItalic.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+}
+
 .journal-emphasis {
-  color: #546096;
+  font-family: "Lato Journal", "Lato", sans-serif;
+  font-weight: 500;
+  font-style: italic;
+  color: inherit;
 }
 
 .journal {
