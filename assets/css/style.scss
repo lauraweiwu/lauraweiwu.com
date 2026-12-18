@@ -196,6 +196,10 @@ html {
 
 
 // Publication components
+.journal-emphasis {
+  -webkit-text-stroke: 0.018em currentColor;
+}
+
 .journal {
   font-style: italic;
   font-weight: 500;
